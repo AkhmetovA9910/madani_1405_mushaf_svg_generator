@@ -1,0 +1,22 @@
+# Generated pages — render_mushaf.py rebuilds them in a couple of minutes
+/output/
+/regenerated/
+/build_v2/pages/
+/release/pages/
+/test_v2/build/
+/test_v3/build/
+
+# Mushaf archives: ~120 MB each, built from the pages directory.
+# The manifests (*.json) DO stay in the repo — they record which sha256
+# was released and weigh a hundred bytes.
+*.zip
+
+# Individual pages laid out for manual inspection
+/build_v2/test_overflow/
+
+# macOS / IDE / local settings
+.DS_Store
+.idea/
+__pycache__/
+*.pyc
+.claude/settings.local.json
